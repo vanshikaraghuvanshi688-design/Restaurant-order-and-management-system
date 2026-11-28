@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Restaurant Order System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Food Corner</h1>
+        <p>Welcome to our Restaurant!</p>
+    </header>
+
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#order">Place Order</a>
+    </nav>
+
+    <main>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+
+            <table>
+                <tr>
+                    <th>Food Item</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Pizza</td>
+                    <td>200</td>
+                </tr>
+
+                <tr>
+                    <td>Burger</td>
+                    <td>100</td>
+                </tr>
+
+                <tr>
+                    <td>Pasta</td>
+                    <td>150</td>
+                </tr>
+
+                <tr>
+                    <td>Sandwich</td>
+                    <td>80</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="order">
+            <h2>Place Your Order</h2>
+
+            <form>
+
+                <label for="name">Customer Name:</label>
+                <input type="text" id="name">
+
+                <label for="food">Select Food:</label>
+                <select id="food">
+                    <option value="Pizza">Pizza</option>
+                    <option value="Burger">Burger</option>
+                    <option value="Pasta">Pasta</option>
+                    <option value="Sandwich">Sandwich</option>
+                </select>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" min="1">
+
+                <button type="button" onclick="placeOrder()">
+                    Place Order
+                </button>
+
+            </form>
+
+            <h3 id="result"></h3>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Thank you for visiting Food Corner!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
